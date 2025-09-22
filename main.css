@@ -1,4 +1,4 @@
-@import 'https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap';
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
 
 body {
     font-family: Helvetica, Arial, sans-serif;
@@ -8,74 +8,117 @@ body {
 a {
     text-decoration: none;
     color: #666;
-    
-    &:active {
-        color: #DEB887;
-    }
-    &:hover {
-        color: #00ddff;
-    }
 }
 
-h1{ 
+a:active {
+    color: #DEB887;
+}
+
+a:hover {
+    color: #00ddff;
+}
+
+h1 { 
     font-family: "Lora";
     text-align: center;
     padding: 15vw 0;
     margin: 0 auto;
     border-bottom: 1px solid #d0d0d0;
-    a{
-        font-size: 60px;
-        font-weight: 500;
-        color: #333;
-        &:hover {
-            color: #333;
-        }
-}}
+}
+
+h1 a {
+    font-size: 60px;
+    font-weight: 500;
+    color: #333;
+}
+
+h1 a:hover {
+    color: #333;
+}
 
 nav {
     text-align: center;
     border-bottom: 1px solid #d0d0d0;
-    ul {
-        margin: 0;
-        padding: 0;
-        list-style-type: none;
-        li {
-            margin: 5vw 0;
-            font-size: 20px;
-            text-transform: uppercase;
-            font-family:"Lora";
-        }
-    }
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+li {
+    margin: 5vw 0;
+    font-size: 20px;
+    text-transform: uppercase;
+    font-family:"Lora";
 }
 
 h2 {
     font-family: "Lora";
     color: #666;
 }
-.post-date{
-        color: #333;
-        padding: 10vw 2vw 5vw 0;
-        border-bottom: 1px solid #d0d0d0;
-        text-transform: uppercase;
-        font-weight: 300;
-        text-align: right;
+
+.post-date {
+    color: #333;
+    padding: 10vw 2vw 5vw 0;
+    border-bottom: 1px solid #d0d0d0;
+    text-transform: uppercase;
+    font-weight: 300;
+    text-align: right;
 }
+
 .post-content {
     margin: 0 2vw;
     font-weight: 200;
-    figure{
-        margin: 0 auto;
-        width: 80%;
-        img{
-            width: 100%;
-        }
-    }
-    p{
-        font-weight: 600;
-        font-size: 15px;
-    }
 }
 
+.post-content figure {
+    margin: 0 auto;
+    width: 80%;
+}
 
+.post-content figure img {
+    width: 100%;
+}
 
+.post-content p {
+    font-weight: 600;
+    font-size: 15px;
+}
 
+@media (min-width: 600px) {
+    h1 {
+        padding: 6vw 0;
+    }
+    ul {
+        display: flex;
+        gap: 3vw;
+        justify-content: right;
+    }
+    ul li {
+        margin: 1vw 0;
+    }
+    article {
+        display: grid;
+        grid-template: auto / 1fr 4fr;
+    }
+    .post-content {
+        padding: 5vw 2vw 2vw 2vw;
+        border-bottom: 1px solid #d0d0d0;
+        border-left: 1px solid #d0d0d0;
+        margin: 0;
+    }
+    .post-content figure {
+        width: 50%;
+        margin: 2vw auto;
+    }
+    h2 {
+        margin: 0;
+    }
+    .post-date {
+        font-size: 3vw;
+        padding: 5vw 1vw 0 0;
+        border: none;
+    }
+}
