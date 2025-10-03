@@ -1,0 +1,140 @@
+$font-sans: Helvetica, Arial, sans-serif;
+$font-serif: "Lora", serif;
+
+$color-text: #333;
+$color-muted: #666;
+$color-border: #d0d0d0;
+$color-accent: #00ddff;
+$color-active: #deb887;
+
+@import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap");
+
+body {
+  font-family: $font-sans;
+  margin: 0 2vw;
+}
+
+a {
+  text-decoration: none;
+  color: $color-muted;
+
+  &:active {
+    color: $color-active;
+  }
+
+  &:hover {
+    color: $color-accent;
+  }
+}
+
+h1 {
+  font-family: $font-serif;
+  text-align: center;
+  padding: 15vw 0;
+  margin: 0 auto;
+  border-bottom: 1px solid $color-border;
+
+  a {
+    font-size: 60px;
+    font-weight: 500;
+    color: $color-text;
+
+    &:hover {
+      color: $color-text;
+    }
+  }
+}
+
+nav {
+  text-align: center;
+  border-bottom: 1px solid $color-border;
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+  }
+}
+
+li {
+  margin: 5vw 0;
+  font-size: 20px;
+  text-transform: uppercase;
+  font-family: $font-serif;
+}
+
+h2 {
+  font-family: $font-serif;
+  color: $color-muted;
+}
+
+.post-date {
+  color: $color-text;
+  padding: 10vw 2vw 5vw 0;
+  border-bottom: 1px solid $color-border;
+  text-transform: uppercase;
+  font-weight: 300;
+  text-align: right;
+}
+
+.post-content {
+  margin: 0 2vw;
+  font-weight: 200;
+
+  figure {
+    margin: 0 auto;
+    width: 80%;
+
+    img {
+      width: 100%;
+    }
+  }
+
+  p {
+    font-weight: 600;
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 600px) {
+  h1 {
+    padding: 6vw 0;
+  }
+
+  ul {
+    display: flex;
+    gap: 3vw;
+    justify-content: right;
+
+    li {
+      margin: 1vw 0;
+    }
+  }
+
+  article {
+    display: grid;
+    grid-template: auto / 1fr 4fr;
+  }
+
+  .post-content {
+    padding: 5vw 2vw 2vw 2vw;
+    border-bottom: 1px solid $color-border;
+    border-left: 1px solid $color-border;
+    margin: 0;
+
+    figure {
+      width: 50%;
+      margin: 2vw auto;
+    }
+  }
+
+  h2 {
+    margin: 0;
+  }
+
+  .post-date {
+    font-size: 3vw;
+    padding: 5vw 1vw 0 0;
+    border: none;
+  }
+}
